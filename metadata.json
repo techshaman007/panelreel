@@ -1,0 +1,6 @@
+{
+  "name": "PanelReel",
+  "description": "Convert comic book pages into narrated, camera-animated motion comic videos with Gemini Vision panel sequencing, multi-voice synthesis, and HTML5 Canvas video export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
